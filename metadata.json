@@ -1,0 +1,6 @@
+{
+  "name": "PAJACK",
+  "description": "PAJACK — Website identitas personal dan ruang digital seputar teknologi, jaringan komputer, musik, dan aktivitas pribadi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

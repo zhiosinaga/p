@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" fill="none">
+  <rect x="2" y="2" width="60" height="60" rx="16" fill="#09090D" />
+  <rect
+    x="2"
+    y="2"
+    width="60"
+    height="60"
+    rx="16"
+    fill="url(#glass_bg)"
+    stroke="url(#glass_stroke)"
+    stroke-width="3"
+  />
+  <path
+    d="M21 47V17H35.5C41.8 17 45.8 20.6 45.8 26.3C45.8 32 41.8 35.6 35.5 35.6H27.8V47H21ZM27.8 29.8H34.8C37.6 29.8 39.2 28.5 39.2 26.3C39.2 24.1 37.6 22.8 34.8 22.8H27.8V29.8Z"
+    fill="url(#silver_p)"
+  />
+  <defs>
+    <linearGradient id="glass_bg" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.14" />
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0.02" />
+    </linearGradient>
+    <linearGradient id="glass_stroke" x1="4" y1="4" x2="60" y2="60" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.65" />
+      <stop offset="1" stop-color="#A1A1AA" stop-opacity="0.25" />
+    </linearGradient>
+    <linearGradient id="silver_p" x1="21" y1="17" x2="45" y2="47" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF" />
+      <stop offset="1" stop-color="#D4D4D8" />
+    </linearGradient>
+  </defs>
+</svg>
