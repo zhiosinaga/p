@@ -31,7 +31,7 @@ export const siteConfig: SiteConfig = {
   heroVisual: '/src/assets/images/logopajack.png',
   loadingImages: [
     '/src/assets/images/logopajack.png',
-    '/src/assets/images/aboutme.jpg',
+    '/src/assets/images/aboutmeblck.jpg',
   ],
   loadingDurationMs: 2800,
   navItems: [
